@@ -1,0 +1,20 @@
+Student ID: 2021-3423
+Name: Ralph Erickson J.Adal
+Age: 35
+Grades: 92
+----------------------
+Student ID: ewrqeq
+Name: qweqwe
+Age: qweqw
+Grades: qweqwe
+----------------------
+Student ID: qweqwe
+Name: asdqwdasd
+Age: qweqweasda
+Grades: 90.7
+----------------------
+Student ID: qweqwe
+Name: edfsdf
+Age: q434
+Grades: 90.5
+----------------------
